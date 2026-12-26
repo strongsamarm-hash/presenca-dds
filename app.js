@@ -1,5 +1,5 @@
 "use strict";
-const VERSAO="1.0.0",KEY="dds-pwa-v1",META="dds-pwa-meta",PINK="dds-pwa-pin",$=s=>document.querySelector(s);
+const VERSAO="1.0.1",KEY="dds-pwa-v1",META="dds-pwa-meta",PINK="dds-pwa-pin",$=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>"&#"+c.charCodeAt(0)+";");
 let db={team:[],days:{}},meta={},instalar=null;
 try{meta=JSON.parse(localStorage.getItem(META))||{}}catch(e){}
