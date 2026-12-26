@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#0a7ea8">
+<title>Presença nos DDS</title>
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="app.css"></head><body>
+<form id="trava" hidden autocomplete="off"><h1>Presença nos DDS</h1><label for="pin">Digite o PIN</label><input id="pin" type="password" inputmode="numeric" maxlength="8" autocomplete="off"><button class="on">Entrar</button><p id="perr" role="alert"></p></form>
+<main>
+<header><h1>Presença nos DDS</h1><button id="bbkp" data-tab="bkp" aria-label="Backup e segurança">💾</button><button id="btema" data-act="tema" aria-label="Tema de cores" aria-expanded="false">🎨</button><div id="temas" hidden></div></header>
+<div class="row" id="tabs"></div>
+<div id="aviso" hidden></div>
+<div id="view"></div>
+<input type="file" id="file" accept=".json,.txt,application/json,text/plain" hidden>
+<dialog id="dlg"></dialog>
+<div id="msg" role="status"></div>
+</main>
+<script src="app.js"></script></body></html>
