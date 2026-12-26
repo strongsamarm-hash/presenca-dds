@@ -1,5 +1,5 @@
 // Mude VERSAO a cada atualizacao publicada.
-const VERSAO="dds-pwa-1.0.1",ARQ=["./","app.css","app.js","manifest.webmanifest","icone-dds-192.png","icone-dds-512.png"];
+const VERSAO="dds-pwa-1.0.2",ARQ=["./","app.css","app.js","manifest.webmanifest","icone-dds-192.png","icone-dds-512.png"];
 self.addEventListener("install",e=>e.waitUntil(caches.open(VERSAO).then(c=>c.addAll(ARQ.map(u=>new Request(u,{cache:"reload"}))))));
 // Apaga so caches deste app: o endereco github.io e dividido com outros apps da mesma conta.
 self.addEventListener("activate",e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith("dds-pwa-")&&x!=VERSAO).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));

@@ -34,3 +34,4 @@ header h1{flex:1}#bbkp{width:44px;padding:0;font-size:20px;background:transparen
 .sn{display:flex;gap:8px;align-items:center;border-top:1px solid var(--line);padding:6px 0}.sn span{flex:1}.sn small{color:var(--mut)}
 dialog{border:1px solid var(--line);border-radius:16px;background:var(--card);color:var(--ink);max-width:420px;width:calc(100% - 32px);padding:16px}dialog::backdrop{background:#0008}dialog h2{margin:0 0 8px;font-size:18px}dialog button{width:100%;margin-top:8px}dialog .pri{background:var(--ac);color:#fff}
 #trava{position:fixed;inset:0;z-index:20;background:var(--bg);display:grid;place-content:center;gap:10px;padding:24px;text-align:center}#trava[hidden]{display:none}#trava input{text-align:center;font-size:24px;letter-spacing:8px}
+#msg button{color:var(--ink)}
